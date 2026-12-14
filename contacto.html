@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Consultas a Trama.">
+<title>Contacto | Trama</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="header__logo" href="index.html">Trama</a>
+  <nav class="header__nav" aria-label="Principal">
+    <a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+<main class="main">
+<h1>Consultas</h1>
+<form id="contacto" class="form">
+  <label>Nombre <input name="nombre" required minlength="3"></label>
+  <label>Email <input name="email" type="email" required></label>
+  <label>Mensaje <textarea name="mensaje" required minlength="10" rows="5"></textarea></label>
+  <button class="btn">Preparar consulta</button>
+</form>
+<p id="estado" role="status"></p>
+<div id="confirmacion" class="aviso" role="alert" hidden>
+  <p>Tu consulta está lista. Falta enviarla.</p>
+  <a id="enviar" class="btn" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+</div>
+</main>
+<footer class="footer"><p>Trama, indumentaria. Proyecto académico con datos ficticios.</p></footer>
+<script type="module" src="js/contacto.js"></script>
+</body>
+</html>

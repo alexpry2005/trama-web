@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de ropa de Trama.">
+<title>Catálogo | Trama</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="header__logo" href="index.html">Trama</a>
+  <nav class="header__nav" aria-label="Principal">
+    <a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+<main class="main">
+<h1>Catálogo</h1>
+<div class="filtros" role="search">
+  <label>Buscar <input id="buscar" type="search"></label>
+  <label>Categoría <select id="categoria"><option value="">Todas</option></select></label>
+</div>
+<p id="estado" role="status"></p>
+<ul id="productos" class="grilla"></ul>
+<section class="carrito" aria-labelledby="t-carrito">
+  <h2 id="t-carrito">Tu carrito</h2>
+  <ul id="items"></ul>
+  <p>Total: <strong id="total"></strong></p>
+  <form id="pedido" class="form">
+    <label>Nombre <input name="nombre" required minlength="3"></label>
+    <label>Dirección de entrega <input name="direccion" required minlength="5"></label>
+    <button class="btn">Confirmar pedido</button>
+  </form>
+  <div id="confirmacion" class="aviso" role="alert" hidden>
+    <p>Tu pedido está listo. Falta enviarlo.</p>
+    <a id="enviar" class="btn" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer class="footer"><p>Trama, indumentaria. Proyecto académico con datos ficticios.</p></footer>
+<script type="module" src="js/catalogo.js"></script>
+</body>
+</html>

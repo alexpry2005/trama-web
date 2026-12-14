@@ -1,0 +1,44 @@
+[
+ {
+  "id": 1,
+  "nombre": "Remera básica",
+  "categoria": "remeras",
+  "precio": 14000,
+  "imagen": "img/p1.svg"
+ },
+ {
+  "id": 2,
+  "nombre": "Remera oversize",
+  "categoria": "remeras",
+  "precio": 17500,
+  "imagen": "img/p2.svg"
+ },
+ {
+  "id": 3,
+  "nombre": "Buzo canguro",
+  "categoria": "abrigos",
+  "precio": 38000,
+  "imagen": "img/p3.svg"
+ },
+ {
+  "id": 4,
+  "nombre": "Campera de jean",
+  "categoria": "abrigos",
+  "precio": 55000,
+  "imagen": "img/p4.svg"
+ },
+ {
+  "id": 5,
+  "nombre": "Jean recto",
+  "categoria": "pantalones",
+  "precio": 42000,
+  "imagen": "img/p5.svg"
+ },
+ {
+  "id": 6,
+  "nombre": "Jogger",
+  "categoria": "pantalones",
+  "precio": 29000,
+  "imagen": "img/p6.svg"
+ }
+]
